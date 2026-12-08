@@ -1,7 +1,7 @@
 # Spatial Capacity and Accessibility Management System for Urban Earthquake Assembly Areas (Case Study: Çankaya, Ankara)
 
 **Course:** GMT 352 – Geographical Information Systems (Hacettepe University)  
-**Instructor:** Dr. Berk Anbaroğlu  
+**Instructor:** Doç. Dr. Berk Anbaroğlu  
 **Student:** Doruk ÖCAL
 ---
 
