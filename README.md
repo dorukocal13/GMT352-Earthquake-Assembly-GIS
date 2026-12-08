@@ -1,0 +1,1 @@
+# GMT352-Earthquake-Assembly-GIS
